@@ -4,13 +4,7 @@ This wiki serves as a comprehensive guide and resource center for both users and
 
 ## For Modders
 
-The BG3 Mod Helper is intended to streamline your modding workflow with a variety of features:
-
-- **UUID/Handle Generation**: Simplifies the creation and management of UUIDs and Handles directly within VS Code.
-- **File Conversion Tools**: Easily convert between `.DDS` and `.png` formats with context menu options.
-- **Mod Packing and Launching**: Pack your mod and launch Baldur's Gate 3 right from VS Code, streamlining testing and development.
-
-To learn how to use all the tools and features please visit the [Extension Features](#extension-features)(COMING SOON) section.
+The BG3 Mod Helper is intended to streamline your modding workflow with a variety of features. To learn how to use all the tools and features please visit the [Extension Features](#extension-features)(COMING SOON) section.
 
 ## For Developers
 
