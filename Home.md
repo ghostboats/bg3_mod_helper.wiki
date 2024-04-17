@@ -10,7 +10,7 @@ The BG3 Mod Helper is intended to streamline your modding workflow with a variet
 - **File Conversion Tools**: Easily convert between `.DDS` and `.png` formats with context menu options.
 - **Mod Packing and Launching**: Pack your mod and launch Baldur's Gate 3 right from VS Code, streamlining testing and development.
 
-Explore detailed guides and tutorials on how to maximize your modding efficiency with BG3 Mod Helper in the [Modding Guide](#modding-guides) section.
+To learn how to use all the tools and features please visit the [Extension Features](#extension-features)(COMING SOON) section.
 
 ## For Developers
 
@@ -20,11 +20,11 @@ Interested in contributing to the BG3 Mod Helper? This section is for anyone loo
 - **Architecture Overview**: Understand the architecture, including how the extension integrates with VS Code and the Baldur's Gate 3 game files.
 - **Contribute Code**: Guidelines on submitting contributions, coding standards, and how to submit pull requests.
 
-For more details, check out our [Developers' Guide](#developers-guide).
+For more details, check out the [Developers' Guide](#developers-guide)(COMING SOON) section.
 
 ## Modding Guides
 
-Some quick short guides I have written from various tests and compiling documentation found online by others
+Some quick short guides I have written from various tests and compiling documentation found online by others. (COMING SOON)
 
 ## Installation & Download Options
 
